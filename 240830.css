@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: min(100vw, 166.6667vh);
+    height: min(60vw, 100vh);
+    margin: auto;
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-rows: 6.3% 6.3% 6.3% 6.3% 6.3% 6.3% 6.3% 6.3% 6.3% 6.3% 37%;
+    gap: 0;
+    background: black;
+}
+
+section {
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    transition: filter 0.3s;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transform-origin: 0 0;
+}
+
+section:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1 / 12;
+}
+
+section:nth-child(1) img {
+    height: 100%;
+    object-fit: contain;
+}
+
+section:nth-child(2) img {
+    transform: translate(13%, -74%) scale(1.4);
+}
+
+section:nth-child(3) img {
+    transform: translate(-12%, -74%) scale(1.4);
+}
+
+section:nth-child(4) img {
+    transform: translate(-22%, -74%) scale(1.4);
+}
+
+section:nth-child(5) img {
+    transform: translate(-22%, -74%) scale(1.4);
+}
+
+section:nth-child(6) img {
+    transform: translate(-12%, -74%) scale(1.4);
+}
+
+section:nth-child(7) img {
+    transform: translate(13%, -74%) scale(1.4);
+}
+
+section:nth-child(8) img {
+    transform: translate(-2%, -74%) scale(1.4);
+}
+
+section:nth-child(9) img {
+    transform: translate(-12%, -74%) scale(1.4);
+}
+
+section:nth-child(10) img {
+    transform: translate(-17%, -74%) scale(1.4);
+}
+
+section:nth-child(11) img {
+    transform: translate(-19%, -74%) scale(1.4);
+}
+
+section:nth-child(12) img {
+    height: 100%;
+    object-fit: cover;
+    transform-origin: 50% 50%;
+    transform: translate(20%, -95%) scale(8);
+}
+
+body:has(section:nth-child(1):hover) section:not(:first-child) {
+    filter: brightness(0.2);
+}
